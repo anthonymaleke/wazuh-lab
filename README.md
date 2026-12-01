@@ -34,11 +34,11 @@ Full lab in one video: [Watch on YouTube](https://youtu.be/Sv7vw-rw3vo)
 
 Each part lives in its own repository and its README is self-contained.
 
-| Part | Repository | What it covers |
-| ---- | ---------- | -------------- |
-| 1 | `wazuh-azure-prereqs` | Resource group, network, firewall rules, Ubuntu VM, SSH access, cost controls |
-| 2 | `wazuh-install` | Wazuh installation assistant, credentials, dashboard login, service checks |
-| 3 | `wazuh-agent-detection` | Windows VM, agent install and enrollment, failed-logon and file integrity detections, cleanup |
+| Part | Repository | What it covers | Link |
+| ---- | ---------- | -------------- | ---- |
+| 1 | `wazuh-azure-prereqs` | Resource group, network, firewall rules, Ubuntu VM, SSH access, cost controls | [Prereqs](https://github.com/anthonymaleke/wazuh-azure-prereqs) |
+| 2 | `wazuh-install` | Wazuh installation assistant, credentials, dashboard login, service checks | [Install](https://github.com/anthonymaleke/wazuh-install) |
+| 3 | `wazuh-agent-detection` | Windows VM, agent install and enrollment, failed-logon and file integrity detections | [Agent](https://github.com/anthonymaleke/wazuh-agent-detection) |
 
 ## Requirements
 
