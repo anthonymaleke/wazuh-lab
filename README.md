@@ -6,7 +6,7 @@ Built against the official Wazuh documentation (version 4.14.x, installation ass
 
 ## Video walkthrough
 
-Full lab in one video: [Watch on YouTube](YOUTUBE_VIDEO_LINK_HERE)
+Full lab in one video: [Watch on YouTube](https://youtu.be/Sv7vw-rw3vo)
 
 ## Lab architecture
 
@@ -60,7 +60,3 @@ A free Azure account is limited to 4 vCPUs in total per region. The Wazuh server
 - Installation guide: https://documentation.wazuh.com/current/installation-guide/index.html
 - Quickstart: https://documentation.wazuh.com/current/quickstart.html
 - Proof of concept guides: https://documentation.wazuh.com/current/proof-of-concept-guide/index.html
-
-## License
-
-MIT
