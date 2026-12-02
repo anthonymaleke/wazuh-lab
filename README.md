@@ -1,12 +1,22 @@
+<p align="center">
+<img src="https://imgur.com/a/Na4EQXK" alt="Wazuh logo"/>
+</p>
+
 # Wazuh SIEM Lab on Microsoft Azure
 
 A three-part lab that builds a working Wazuh SIEM in Azure, from an empty subscription to a live dashboard receiving alerts from a monitored Windows endpoint.
 
 Built against the official Wazuh documentation (version 4.14.x, installation assistant method). This is an original lab write-up, not a copy of any other author's repository.
 
+## Portfolio Project
+
+**Author:** Anthony Maleke
+
+**Contact:** [Linkedin](https://www.linkedin.com/in/anthonymaleke/)
+
 ## Video walkthrough
 
-Full lab in one video: [Watch on YouTube](https://youtu.be/Sv7vw-rw3vo)
+[Youtube: Install Wazuh from Scratch](https://youtu.be/Sv7vw-rw3vo)
 
 ## Lab architecture
 
@@ -34,11 +44,11 @@ Full lab in one video: [Watch on YouTube](https://youtu.be/Sv7vw-rw3vo)
 
 Each part lives in its own repository and its README is self-contained.
 
-| Part | Repository | What it covers | Link |
-| ---- | ---------- | -------------- | ---- |
-| 1 | `wazuh-azure-prereqs` | Resource group, network, firewall rules, Ubuntu VM, SSH access, cost controls | [Prereqs](https://github.com/anthonymaleke/wazuh-azure-prereqs) |
-| 2 | `wazuh-install` | Wazuh installation assistant, credentials, dashboard login, service checks | [Install](https://github.com/anthonymaleke/wazuh-install) |
-| 3 | `wazuh-agent-detection` | Windows VM, agent install and enrollment, failed-logon and file integrity detections | [Agent](https://github.com/anthonymaleke/wazuh-agent-detection) |
+| Part | Repository | What it covers |
+| ---- | ---------- | -------------- |
+| 1 | [wazuh-azure-prereqs](https://github.com/anthonymaleke/wazuh-azure-prereqs) | Resource group, network, firewall rules, Ubuntu VM, SSH access, cost controls |
+| 2 | [wazuh-install](https://github.com/anthonymaleke/wazuh-install) | Wazuh installation assistant, credentials, dashboard login, service checks |
+| 3 | [wazuh-agent-detection](https://github.com/anthonymaleke/wazuh-agent-detection) | Windows VM, agent install and enrollment, failed-logon and file integrity detections |
 
 ## Requirements
 
