@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://imgur.com/a/Na4EQXK" alt="Wazuh logo"/>
+<img src="https://imgur.com/FUu5gTr" alt="Wazuh logo"/>
 </p>
 
 # Wazuh SIEM Lab on Microsoft Azure
